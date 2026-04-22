@@ -1,16 +1,93 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌱 Skill Development & Community Platform
 
-Currently, two official plugins are available:
+A modern web platform focused on **skill development, training programs, and community growth**.
+This project helps individuals **learn, connect, and build real opportunities** through a structured and engaging experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👉kegps.com
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Features
+
+* 🎯 Skill-based training programs
+* 👥 Community-driven platform
+* 📚 Structured learning sections
+* 📝 Join / Franchise / Contact forms
+* 📱 Fully responsive design
+* ⚡ Smooth animations (AOS)
+* 🎨 Clean and modern UI
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React
+* **Styling:** CSS3
+* **Icons:** React Icons
+* **Animations:** AOS (Animate On Scroll)
+* **Routing:** React Router
+
+---
+
+## 📂 Folder Structure
+
+```
+src/
+│── components/
+│   ├── Navbar/
+│   ├── Footer/
+│   ├── Hero/
+│   ├── Programs/
+│   ├── Join/
+│   └── ScrollToTop/
+│
+│── pages/
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── Programs.jsx
+│   ├── Contact.jsx
+│
+│── assets/
+│── App.jsx
+│── main.jsx
+```
+
+---
+
+
+
+
+## 🎨 Design System
+
+* Primary Color: `#1F5D3B`
+* Secondary Color: `#2E8B57`
+* Background: `#EAF5F0`
+* Accent: `#9E3B2E`
+
+Clean, minimal, and focused on **readability + user experience**.
+
+---
+
+## 📸 Screenshots
+
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+Feel free to fork this repo and submit a pull request.
+
+---
+
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
+
