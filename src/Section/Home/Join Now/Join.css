@@ -1,0 +1,173 @@
+.enroll-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 15px;
+  background: #f9fafb;
+}
+
+/* CONTAINER */
+.enroll-container {
+  display: flex;
+  max-width: 900px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+}
+
+/* LEFT INFO */
+.enroll-info {
+  flex: 1;
+  padding: 40px;
+  background: linear-gradient(135deg, #16a34a, #14532d);
+  color: #fff;
+}
+
+.enroll-info h2 {
+   font-size: clamp(24px, 4vw, 32px);
+  margin-bottom: 15px;
+}
+
+.enroll-info p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.enroll-info ul {
+  list-style: none;
+}
+
+.enroll-info li {
+  margin-bottom: 10px;
+}
+
+/* FORM */
+.enroll-form {
+  flex: 1;
+  padding: 40px;
+}
+
+.enroll-form h3 {
+  margin-bottom: 20px;
+  color: #14532d;
+}
+
+/* INPUTS */
+.enroll-form input,
+.enroll-form select,
+.enroll-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+
+
+.enroll-form input:focus,
+.enroll-form select:focus,
+.enroll-form textarea:focus {
+  border-color: #16a34a;
+}
+
+/* BUTTON */
+.enroll-form button {
+  width: 100%;
+  padding: 12px;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.enroll-form button:hover {
+  background: #14532d;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* RESPONSIVE */
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* 💻 Tablets (<= 1024px) */
+@media (max-width: 1024px) {
+  .enroll-container {
+    max-width: 90%;
+  }
+
+  .enroll-info,
+  .enroll-form {
+    padding: 30px;
+  }
+
+  .enroll-info h2 {
+    font-size: 28px;
+  }
+
+  .enroll-form h3 {
+    font-size: 22px;
+  }
+}
+
+/* 📱 Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .enroll-container {
+    flex-direction: column;
+  }
+
+  .enroll-info,
+  .enroll-form {
+    width: 100%;
+  }
+
+  .enroll-info {
+    text-align: center;
+  }
+
+  .enroll-info ul {
+    padding-left: 0;
+  }
+}
+
+/* 📱 Small Mobile (<= 480px) */
+@media (max-width: 480px) {
+  .enroll-info,
+  .enroll-form {
+    padding: 25px 20px;
+  }
+
+  .enroll-info h2 {
+    font-size: 24px;
+  }
+
+  .enroll-form h3 {
+    font-size: 20px;
+  }
+
+  .enroll-form input,
+  .enroll-form select,
+  .enroll-form textarea {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .enroll-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

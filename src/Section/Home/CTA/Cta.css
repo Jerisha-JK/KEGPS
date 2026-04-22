@@ -1,0 +1,109 @@
+.cta-section {
+  position: relative;
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+  overflow: hidden;
+
+  /* Background image settings */
+  background: url("../../../assets/cta3.jpg") center/cover no-repeat; /* Replace with your image path */
+ 
+
+  /* Optional overlay for readability */
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0,0.3); /* Dark overlay to make text readable */
+}
+
+.cta-container {
+  max-width: 900px;
+  margin: auto;
+  z-index: 2;
+  position: relative;
+}
+
+.cta-section h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.cta-section p {
+    color: #f9fafb;
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #22c55e;
+  color: #fff;
+  padding: 15px 30px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #16a34a;
+  
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+}
+
+/* Optional: floating background shapes */
+.cta-section::before,
+.cta-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.cta-section::before {
+  width: 300px;
+  height: 300px;
+  background: #ffffff;
+  top: -50px;
+  left: -50px;
+}
+
+.cta-section::after {
+  width: 250px;
+  height: 250px;
+  background: #facc15;
+  bottom: -50px;
+  right: -50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cta-section h2 {
+    font-size: 32px;
+  }
+  .cta-section p {
+    font-size: 16px;
+  }
+}

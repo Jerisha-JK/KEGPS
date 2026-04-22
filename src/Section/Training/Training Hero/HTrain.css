@@ -1,0 +1,168 @@
+.training-hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  background: linear-gradient(135deg, #f9fafb 50%, #dcfce7 50%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* LEFT */
+.training-left {
+  max-width: 600px;
+  z-index: 2;
+}
+
+.training-left h1 {
+  font-size: 56px;
+  color: #14532d;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.training-left h1 span {
+  color: #22c55e;
+}
+
+.training-left p {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.training-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  background: #16a34a;
+  color: #fff;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #14532d;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #16a34a;
+  color: #16a34a;
+  padding: 14px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: #16a34a;
+  color: #fff;
+}
+
+/* STATS */
+.training-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.training-stats h3 {
+  color: #14532d;
+  font-size: 26px;
+}
+
+.training-stats p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* RIGHT */
+.training-right {
+  position: relative;
+  width: 500px;
+  height: 500px;
+}
+
+/* FLOATING CARDS */
+.floating-card {
+  position: absolute;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #14532d;
+  font-weight: 500;
+}
+
+.floating-card svg {
+  color: #22c55e;
+  font-size: 22px;
+}
+
+/* POSITIONING */
+.card-1 {
+  top: 20px;
+  left: 40px;
+}
+
+.card-2 {
+  bottom: 80px;
+  right: 20px;
+}
+
+.card-3 {
+  top: 200px;
+  left: 120px;
+}
+
+/* GLOW EFFECT */
+.hero-glow {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, #22c55e, transparent 70%);
+  top: 100px;
+  left: 80px;
+  filter: blur(80px);
+  opacity: 0.4;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .training-hero {
+    flex-direction: column;
+    padding: 110px 20px;
+    text-align: center;
+  }
+
+  .training-left h1 {
+  font-size: 45px;
+  color: #14532d;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+  .training-right {
+    display: none;
+  }
+
+  .training-buttons{
+    width: 300px;
+  }
+ 
+
+  .training-stats {
+    justify-content: center;
+  }
+}

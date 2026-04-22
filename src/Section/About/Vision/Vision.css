@@ -1,0 +1,67 @@
+.vision-mission-section {
+  padding: 100px 20px;
+  background-color: #f9fafb;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  color: #14532d;
+  margin-bottom: 60px;
+}
+
+.vision-mission-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.vision, .mission {
+  flex: 1 1 300px;
+  max-width: 100%;
+  background: #ffffff;
+  box-sizing: border-box;
+  padding: 40px 30px;
+  border-radius: 12px;
+  border-left: 6px solid #22c55e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vision:hover, .mission:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(34, 197, 94, 0.2);
+}
+
+.icon {
+  font-size: 40px;
+  color: #22c55e;
+  margin-bottom: 20px;
+}
+
+.vision h3, .mission h3 {
+  font-size: 28px;
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+.vision p, .mission p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .vision-mission-content {
+    flex-direction: column;
+    align-items: center;
+  }
+  .vision, .mission {
+    width: 100%;
+  }
+}

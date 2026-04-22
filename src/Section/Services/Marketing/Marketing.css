@@ -1,0 +1,104 @@
+/* ================================
+   MARKETING SUPPORT ALT (FLOW)
+================================ */
+.ms-alt {
+  padding: 100px 20px;
+  background: #f0fdf4;
+  text-align: center;
+}
+
+/* HEADER */
+.ms-alt-header h2 {
+  font-size: 40px;
+  color: #14532d;
+}
+
+.ms-alt-header h2 span {
+  color: #22c55e;
+}
+
+.ms-alt-header p {
+  color: #374151;
+  max-width: 600px;
+  margin: 15px auto 50px;
+}
+
+.ms-alt-tag {
+  background: rgba(34,197,94,0.1);
+  color: #14532d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* FLOW */
+.ms-alt-flow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+/* STEP */
+.ms-step {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+}
+
+/* ICON */
+.ms-icon {
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  background: #22c55e;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 22px;
+  margin-bottom: 15px;
+  box-shadow: 0 10px 20px rgba(34,197,94,0.3);
+}
+
+/* TEXT */
+.ms-step h4 {
+  color: #14532d;
+  margin-bottom: 8px;
+}
+
+.ms-step p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* CONNECTOR LINE */
+.ms-line {
+  position: absolute;
+  top: 30px;
+  right: -50%;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #22c55e, #bbf7d0);
+  z-index: -1;
+}
+
+/* BUTTON */
+.ms-alt-btn {
+  margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .ms-alt-flow {
+    flex-direction: column;
+  }
+
+  .ms-line {
+    display: none;
+  }
+}

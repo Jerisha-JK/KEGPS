@@ -1,0 +1,32 @@
+.scroll-top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  background: #1F5D3B;   /* dark green */
+  color: #FFFFFF;
+
+  /* border: 2px solid rgba(31, 93, 59, 0.2); */
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+
+  padding: 5px;
+  border-radius: 50%;
+
+  cursor: pointer;
+  
+  box-shadow: 0 10px 30px rgba(0,0,0,0.0);
+  z-index: 999;
+  
+  transition: all 0.3s ease;
+}
+
+.scroll-top-btn svg{
+    font-size: 30px;
+    
+}
+
+.scroll-top-btn:hover {
+  background: #2E8B57;  /* lighter green */
+  transform: translateY(-4px) scale(1.05);
+}

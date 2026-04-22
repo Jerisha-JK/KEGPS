@@ -1,0 +1,126 @@
+/* ================================
+   LOAN SECTION (UNIQUE LAYOUT)
+================================ */
+.loan-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+}
+
+.loan-container {
+  max-width: 100%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 45% 45%;
+  gap: 20px;
+  align-items: center;
+}
+
+/* LEFT & RIGHT */
+.loan-left,
+.loan-right {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #dcfce7;
+}
+
+.loan-left h3,
+.loan-right h3 {
+  margin-bottom: 15px;
+  color: #14532d;
+}
+
+/* LIST */
+.loan-left ul,
+.loan-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.loan-left li,
+.loan-right li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #374151;
+}
+
+/* ICON */
+.icon {
+  color: #22c55e;
+}
+
+/* CENTER CARD */
+.loan-center {
+  display: flex;
+  justify-content: center;
+}
+
+.loan-card {
+  background: #14532d;
+  color: #fff;
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 350px;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* ICON */
+.loan-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #facc15;
+}
+
+/* TEXT */
+.loan-card h2 {
+  margin-bottom: 10px;
+}
+
+.loan-card p {
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+/* DETAILS */
+.loan-details {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.loan-details h4 {
+  color: #facc15;
+}
+
+/* BUTTON */
+.loan-card .btn-primary {
+  background: #fff;
+  color: #14532d;
+  margin-top: 15px;
+}
+
+/* DOC BOX */
+.loan-docs {
+  margin-top: 20px;
+  background: rgba(34,197,94,0.1);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  color: #14532d;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .loan-container {
+    grid-template-columns: 1fr;
+  }
+
+  .loan-center {
+    order: -1;
+  }
+}

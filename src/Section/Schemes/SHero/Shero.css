@@ -1,0 +1,165 @@
+.schemes-hero {
+  min-height: 100vh;
+  padding: 60px 80px;
+  background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+
+  display: flex;
+  align-items: center;
+}
+
+/* CONTAINER */
+.schemes-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  max-width: 1250px;
+  width: 100%;
+  margin: auto;
+  gap: 40px;
+}
+
+/* TEXT SIDE */
+.schemes-text {
+  flex: 1;
+  margin: 45px;
+  /* max-width: 580px; */
+}
+
+.schemes-text h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: #14532d;
+  margin-bottom: 20px;
+}
+
+.schemes-text span {
+  color: #16a34a;
+}
+
+.schemes-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 35px;
+}
+
+/* BUTTONS */
+.schemes-buttons {
+  display: flex;
+  gap: 18px;
+}
+
+.primary-btn {
+  padding: 14px 28px;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #14532d;
+}
+
+.secondary-btn {
+  padding: 14px 28px;
+  border: 2px solid #16a34a;
+  color: #16a34a;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* VISUAL SIDE */
+.schemes-visual {
+  flex: 1;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* IMAGE FIX */
+.schemes-visual img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+}
+
+/* FLOATING CARDS */
+.scheme-card {
+  position: absolute;
+  background: #ffffff;
+  padding: 14px 20px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  text-align: left;
+  min-width: 160px;
+}
+
+/* TEXT INSIDE CARDS */
+.scheme-card h4 {
+  font-size: 15px;
+  color: #14532d;
+  margin-bottom: 4px;
+}
+
+.scheme-card p {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* PERFECT POSITIONING */
+.card1 {
+  top: -10px;
+  left: 10%;
+}
+
+.card2 {
+  bottom: -10px;
+  right: 5%;
+}
+
+.card3 {
+  top: 45%;
+  right: -20px;
+  transform: translateY(-50%);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .schemes-hero {
+    padding: 60px 20px;
+  }
+
+  .schemes-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    margin-top: 54px;
+    gap: 0px;
+  }
+
+  .schemes-text h1 {
+    font-size: 38px;
+  }
+
+  .schemes-text p{
+    display: none;
+  }
+
+  .schemes-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .scheme-card {
+    display: none; /* cleaner mobile */
+  }
+}
